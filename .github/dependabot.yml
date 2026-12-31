@@ -1,0 +1,16 @@
+version: 2
+updates:
+  # fleet-waiver: freshness -- 無第三方依賴（核心工具與 CI 只用 Python 標準函式庫與 git）
+  # fleet-waiver: multi-commit -- 2026-12-31 自 ai-inbox 獨立建立
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "07:00"
+      timezone: "Asia/Taipei"
+    open-pull-requests-limit: 5
+    labels: ["dependencies", "github-actions"]
+    groups:
+      github-actions:
+        patterns: ["*"]

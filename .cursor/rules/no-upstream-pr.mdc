@@ -1,0 +1,6 @@
+---
+description: PR and push strictly target SanHsien/surgical-diff-audit
+alwaysApply: true
+---
+
+本倉庫為 `SanHsien/surgical-diff-audit`。所有 commit、push 與 PR 一律僅指向 `SanHsien/surgical-diff-audit`，禁止對其他上游倉庫開 PR 或推送。

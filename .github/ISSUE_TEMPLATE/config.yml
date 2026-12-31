@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 本倉庫維護層貢獻說明
+    url: https://github.com/SanHsien/surgical-diff-audit/blob/main/CONTRIBUTING.md
+    about: Windows gate、維護工具、CI 與治理文件問題看這裡。
+  - name: 安全問題私下回報
+    url: https://github.com/SanHsien/surgical-diff-audit/security/advisories/new
+    about: 漏洞、憑證或敏感資料問題請勿建立公開 Issue。
